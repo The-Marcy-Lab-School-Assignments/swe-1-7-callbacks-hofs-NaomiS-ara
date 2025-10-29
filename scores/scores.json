@@ -1,10 +1,10 @@
 {
   "testScores": {
     "Debug Tests": {
-      "DeTe1": 0,
-      "DeTe2": 0,
-      "DeTe3": 0,
-      "DeTe4": 0
+      "DeTe1": 1,
+      "DeTe2": 1,
+      "DeTe3": 1,
+      "DeTe4": 1
     },
     "From Scratch Tests": {
       "FrScTe1": 0,
@@ -64,8 +64,8 @@
     "From Scratch Tests myFind - returns undefined if no element makes the callback return a truthy value": "FrScTe14"
   },
   "humanReadable": {
-    "Debug Tests": "0/4",
-    "finalTestScore": "FINAL SCORE: 0/18",
+    "Debug Tests": "4/4",
+    "finalTestScore": "FINAL SCORE: 4/18",
     "From Scratch Tests": "0/14"
   }
 }
